@@ -1,0 +1,48 @@
+{
+ "accuracy": 0.3958333333333333,
+ "report": {
+  "1_SangatMentah": {
+   "precision": 0.4666666666666667,
+   "recall": 0.4375,
+   "f1-score": 0.45161290322580644,
+   "support": 48.0
+  },
+  "2_Mentah": {
+   "precision": 0.6,
+   "recall": 0.25,
+   "f1-score": 0.35294117647058826,
+   "support": 48.0
+  },
+  "3_Mengkal": {
+   "precision": 0.34545454545454546,
+   "recall": 0.3958333333333333,
+   "f1-score": 0.36893203883495146,
+   "support": 48.0
+  },
+  "4_Matang": {
+   "precision": 0.4166666666666667,
+   "recall": 0.10416666666666667,
+   "f1-score": 0.16666666666666666,
+   "support": 48.0
+  },
+  "5_SangatMatang": {
+   "precision": 0.35185185185185186,
+   "recall": 0.7916666666666666,
+   "f1-score": 0.48717948717948717,
+   "support": 48.0
+  },
+  "accuracy": 0.3958333333333333,
+  "macro avg": {
+   "precision": 0.43612794612794614,
+   "recall": 0.3958333333333333,
+   "f1-score": 0.3654664544755,
+   "support": 240.0
+  },
+  "weighted avg": {
+   "precision": 0.4361279461279461,
+   "recall": 0.3958333333333333,
+   "f1-score": 0.3654664544755,
+   "support": 240.0
+  }
+ }
+}

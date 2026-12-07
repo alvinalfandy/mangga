@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Dataset (unduh sendiri via prep.py / notebook — Roboflow)
+dataset/
+data/
+mango.zip
+
+# Artefak training (besar, hasilkan sendiri dengan train.py / ood.py)
+outputs/*.pt
+outputs/*.npy
+outputs/*.npz
+
+# Environment & secrets
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

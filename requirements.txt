@@ -1,0 +1,18 @@
+# MangoSense — dependensi utama
+# Install: pip install -r requirements.txt
+# Catatan: torch/torchvision CPU cukup (tanpa GPU). Training 40 epoch ±1,5 jam di 2 vCPU.
+
+torch>=2.0
+torchvision>=0.15
+numpy
+pillow
+scikit-learn
+matplotlib
+
+# dataset
+roboflow
+
+# web app
+fastapi
+uvicorn[standard]
+python-multipart
